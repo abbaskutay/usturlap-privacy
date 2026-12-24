@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <title>Gizlilik Politikası / Privacy Policy — Usturlap - Namaz Vakti</title>
+  <style>
+    :root {
+      --bg-light: #faf8f5;
+      --bg-dark: #141212;
+      --surface-light: #ffffff;
+      --surface-dark: #1e1a1a;
+      --text-light: #1f1b1a;
+      --text-dark: #f2ece9;
+      --muted-light: #5c5350;
+      --muted-dark: #b8aba6;
+      --border-light: #e7dfd9;
+      --border-dark: #332b2a;
+      --accent-light: #8c1422;
+      --accent-dark: #f08a95;
+
+      --bg: var(--bg-light);
+      --surface: var(--surface-light);
+      --text: var(--text-light);
+      --muted: var(--muted-light);
+      --border: var(--border-light);
+      --accent: var(--accent-light);
+
+      color-scheme: light dark;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: var(--bg-dark);
+        --surface: var(--surface-dark);
+        --text: var(--text-dark);
+        --muted: var(--muted-dark);
+        --border: var(--border-dark);
+        --accent: var(--accent-dark);
+      }
+    }
+
+    @supports (color: light-dark(white, black)) {
+      :root {
+        --bg: light-dark(var(--bg-light), var(--bg-dark));
+        --surface: light-dark(var(--surface-light), var(--surface-dark));
+        --text: light-dark(var(--text-light), var(--text-dark));
+        --muted: light-dark(var(--muted-light), var(--muted-dark));
+        --border: light-dark(var(--border-light), var(--border-dark));
+        --accent: light-dark(var(--accent-light), var(--accent-dark));
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 24px 16px 56px;
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+      font-size: 16px;
+    }
+
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px 28px;
+    }
+
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 20px;
+      margin-bottom: 28px;
+    }
+
+    .app-badge {
+      display: inline-block;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--accent);
+      letter-spacing: 0.02em;
+      margin-bottom: 6px;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: 1.75rem;
+      line-height: 1.25;
+    }
+
+    .meta {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    .lang-nav {
+      display: flex;
+      gap: 12px;
+      margin-top: 16px;
+      flex-wrap: wrap;
+    }
+
+    .lang-nav a {
+      display: inline-block;
+      padding: 6px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      color: var(--accent);
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+
+    .lang-nav a:hover,
+    .lang-nav a:focus-visible {
+      border-color: var(--accent);
+      text-decoration: underline;
+    }
+
+    section {
+      margin-bottom: 24px;
+    }
+
+    h2 {
+      margin: 28px 0 10px;
+      font-size: 1.25rem;
+      color: var(--accent);
+    }
+
+    h3 {
+      margin: 18px 0 8px;
+      font-size: 1.05rem;
+    }
+
+    p {
+      margin: 0 0 12px;
+    }
+
+    ul {
+      margin: 0 0 14px;
+      padding-left: 22px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    a {
+      color: var(--accent);
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.9em;
+      padding: 1px 5px;
+      border-radius: 4px;
+      border: 1px solid var(--border);
+    }
+
+    hr {
+      border: 0;
+      border-top: 1px solid var(--border);
+      margin: 40px 0;
+    }
+
+    footer {
+      margin-top: 32px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 600px) {
+      main {
+        padding: 24px 18px;
+      }
+      h1 {
+        font-size: 1.45rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="app-badge">Usturlap - Namaz Vakti &middot; <code>com.usturlap.namazvakti</code></div>
+      <h1>Gizlilik Politikası / Privacy Policy</h1>
+      <p class="meta">Son güncelleme / Last updated: 24 Aralık 2026 (December 24, 2026)</p>
+      <nav class="lang-nav" aria-label="Dil seçimi / Language selection">
+        <a href="#tr">Türkçe</a>
+        <a href="#en">English</a>
+      </nav>
+    </header>
+
+    <article id="tr" lang="tr">
+      <h2>Gizlilik Politikası (Türkçe)</h2>
+      <p>
+        Bu gizlilik politikası, <strong>Usturlap - Namaz Vakti</strong> mobil uygulamasının
+        (paket adı: <code>com.usturlap.namazvakti</code>) kullanıcı ve cihaz verilerini nasıl işlediğini açıklar.
+        Kullanıcı gizliliğine saygı duyuyor ve uygulamayı yalnızca temel işlevlerini yerine getirecek en az veri
+        ilkesiyle tasarlıyoruz.
+      </p>
+
+      <h3>1. Toplamadığımız Veriler</h3>
+      <p>
+        <strong>Usturlap - Namaz Vakti</strong> kullanıcı hesabı veya giriş gerektirmez. Uygulama; ad, soyad,
+        e-posta adresi, telefon numarası, reklam kimliği, kullanım analitiği veya üçüncü taraf reklam/izleme
+        verileri <strong>toplamaz</strong>, satmaz ve üçüncü taraflarla pazarlama amacıyla paylaşmaz.
+      </p>
+
+      <h3>2. Kullanılan Cihaz İzinleri ve Amaçları</h3>
+      <ul>
+        <li>
+          <strong>Konum İzni (Yaklaşık ve Hassas Konum):</strong> Yalnızca kullanıcı izin verdiğinde, bulunduğunuz
+          konuma en yakın şehri belirlemek ve Kıble pusulası açısını cihazınız üzerinde hesaplamak için kullanılır.
+          Konum bilginiz geliştirici sunucularına gönderilmez veya kaydedilmez.
+        </li>
+        <li>
+          <strong>Bildirimler, Tam Zamanlı Alarmlar ve Titreşim:</strong> Yalnızca seçtiğiniz namaz vakitleri için
+          cihazınızda yerel hatırlatma bildirimleri zamanlamak ve göstermek amacıyla kullanılır. Uzak sunucu tabanlı
+          bildirim izleme kimliği toplanmaz.
+        </li>
+        <li>
+          <strong>Cihaz Sensörleri (Pusula / İvmeölçer):</strong> Kıble yönünü cihaz üzerinde gerçek zamanlı
+          hesaplamak için kullanılır; sensör verileri kaydedilmez veya dışarıya aktarılmaz.
+        </li>
+      </ul>
+
+      <h3>3. Cihazda Yerel Depolama</h3>
+      <p>
+        Seçili şehir, hatırlatma tercihleri, dil, tema, yazı boyutu, ana ekran widget ayarları ve önbelleğe alınan
+        namaz vakitleri yalnızca cihazınızın yerel depolama alanında (ana ekran widget’larının çalışabilmesi için
+        cihaz içi yerel uygulama paylaşım alanı dahil) saklanır. Uygulama verilerini temizlediğinizde veya uygulamayı
+        kaldırdığınızda bu veriler cihazınızdan silinir.
+      </p>
+
+      <h3>4. Üçüncü Taraf Hizmetler ve Ağ İstekleri</h3>
+      <p>
+        Uygulama tüm ağ iletişimini şifreli <strong>HTTPS</strong> bağlantısı üzerinden gerçekleştirir ve yalnızca
+        aşağıdaki işlevsel hizmetlerle iletişim kurar:
+      </p>
+      <ul>
+        <li>
+          <strong>Türkiye Takvimi (<code>turktakvim.com</code>):</strong> Şehir listelerini ve namaz vakti
+          çizelgelerini almak için kullanılır. Bu isteklerde kişisel kullanıcı verisi değil, yalnızca şehir ve tarih
+          parametreleri iletilir.
+        </li>
+        <li>
+          <strong>Google Çeviri (<code>translate.googleapis.com</code>):</strong> Uygulama Türkçe dışındaki bir
+          dilde kullanıldığında, günün sözünü veya şehir arama terimlerini çevirmek amacıyla isteğe bağlı olarak
+          kullanılabilir.
+        </li>
+        <li>
+          <strong>Google Haritalar (<code>google.com/maps</code>):</strong> Yalnızca kullanıcı Kıble ekranında
+          haritada görüntüleme seçeneğine dokunduğunda cihazdaki harita/tarayıcı üzerinden harici olarak açılır.
+        </li>
+      </ul>
+
+      <h3>5. Çocukların Gizliliği</h3>
+      <p>
+        Uygulamamız 13 yaş altındaki çocuklardan veya herhangi bir kullanıcıdan bilerek kişisel veri toplamaz.
+      </p>
+
+      <h3>6. Güvenlik ve Politika Değişiklikleri</h3>
+      <p>
+        Veri güvenliği için yalnızca HTTPS bağlantıları kullanılır ve kişisel veriler sunucularda tutulmaz. Bu
+        gizlilik politikası zaman zaman güncellenebilir; güncellemeler yeni tarih bilgisiyle birlikte bu sayfada
+        yayınlanır.
+      </p>
+
+      <h3>7. İletişim</h3>
+      <p>
+        Bu gizlilik politikası hakkında sorularınız için bizimle iletişime geçebilirsiniz:<br>
+        <strong>E-posta:</strong> <a href="mailto:fedaideveloper@gmail.com">fedaideveloper@gmail.com</a>
+      </p>
+    </article>
+
+    <hr>
+
+    <article id="en" lang="en">
+      <h2>Privacy Policy (English)</h2>
+      <p>
+        This privacy policy explains how the <strong>Usturlap - Namaz Vakti</strong> mobile application
+        (package ID: <code>com.usturlap.namazvakti</code>) handles user and device information. We respect your
+        privacy and follow data minimization so the app only accesses what is needed for its core features.
+      </p>
+
+      <h3>1. Data We Do Not Collect</h3>
+      <p>
+        <strong>Usturlap - Namaz Vakti</strong> does not require an account or sign-in. The app does
+        <strong>not</strong> collect, sell, or share personal information (such as name, email, or phone number),
+        advertising IDs, analytics, or third-party tracking data.
+      </p>
+
+      <h3>2. Device Permissions and Their Purpose</h3>
+      <ul>
+        <li>
+          <strong>Location Permission (Coarse and Fine Location):</strong> Used strictly on-device, only when
+          granted by the user, to identify the nearest city for prayer times and calculate the Qibla direction.
+          Your location is never sent to or stored on developer servers.
+        </li>
+        <li>
+          <strong>Notifications, Exact Alarms, and Vibration:</strong> Used solely to schedule and deliver local
+          prayer time reminders on your device. No remote push tracking tokens are collected.
+        </li>
+        <li>
+          <strong>Device Sensors (Compass / Accelerometer):</strong> Used on-device in real time to determine the
+          Qibla direction; sensor readings are neither stored nor transmitted.
+        </li>
+      </ul>
+
+      <h3>3. On-Device Local Storage</h3>
+      <p>
+        Your selected city, reminder settings, language, theme, font size, home-screen widget preferences, and
+        cached prayer schedules are stored exclusively on your device (including local app-group / shared storage
+        required for home-screen widgets). Clearing app data or uninstalling the app removes all locally stored
+        information.
+      </p>
+
+      <h3>4. Third-Party Services and Network Requests</h3>
+      <p>
+        All network requests are made over encrypted <strong>HTTPS</strong> connections and are limited to the
+        following functional endpoints:
+      </p>
+      <ul>
+        <li>
+          <strong>Türkiye Takvimi (<code>turktakvim.com</code>):</strong> Used to retrieve city lists and prayer
+          time schedules. Only city and date parameters are requested; no personal user data is sent.
+        </li>
+        <li>
+          <strong>Google Translate (<code>translate.googleapis.com</code>):</strong> Optionally used when the app
+          is set to a non-Turkish language to translate daily quotes or city search terms.
+        </li>
+        <li>
+          <strong>Google Maps (<code>google.com/maps</code>):</strong> Opened externally in your browser or maps
+          app only if you explicitly choose to view the Qibla location on a map.
+        </li>
+      </ul>
+
+      <h3>5. Children’s Privacy</h3>
+      <p>
+        This app does not knowingly collect personal information from children under 13 or from any other user.
+      </p>
+
+      <h3>6. Security and Changes to This Policy</h3>
+      <p>
+        All network traffic uses HTTPS and no personal user data is stored on our servers. We may update this
+        privacy policy from time to time; any changes will be posted on this page with an updated revision date.
+      </p>
+
+      <h3>7. Contact Us</h3>
+      <p>
+        If you have any questions about this privacy policy, please contact us:<br>
+        <strong>Email:</strong> <a href="mailto:fedaideveloper@gmail.com">fedaideveloper@gmail.com</a>
+      </p>
+    </article>
+
+    <footer>
+      &copy; 2026 Usturlap - Namaz Vakti &middot; <a href="mailto:fedaideveloper@gmail.com">fedaideveloper@gmail.com</a>
+    </footer>
+  </main>
+</body>
+</html>
