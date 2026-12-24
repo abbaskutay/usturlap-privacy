@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <title>Destek / Support — Usturlap - Namaz Vakti</title>
+  <style>
+    :root {
+      --bg-light: #faf8f5;
+      --bg-dark: #141212;
+      --surface-light: #ffffff;
+      --surface-dark: #1e1a1a;
+      --text-light: #1f1b1a;
+      --text-dark: #f2ece9;
+      --muted-light: #5c5350;
+      --muted-dark: #b8aba6;
+      --border-light: #e7dfd9;
+      --border-dark: #332b2a;
+      --accent-light: #8c1422;
+      --accent-dark: #f08a95;
+
+      --bg: var(--bg-light);
+      --surface: var(--surface-light);
+      --text: var(--text-light);
+      --muted: var(--muted-light);
+      --border: var(--border-light);
+      --accent: var(--accent-light);
+
+      color-scheme: light dark;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: var(--bg-dark);
+        --surface: var(--surface-dark);
+        --text: var(--text-dark);
+        --muted: var(--muted-dark);
+        --border: var(--border-dark);
+        --accent: var(--accent-dark);
+      }
+    }
+
+    @supports (color: light-dark(white, black)) {
+      :root {
+        --bg: light-dark(var(--bg-light), var(--bg-dark));
+        --surface: light-dark(var(--surface-light), var(--surface-dark));
+        --text: light-dark(var(--text-light), var(--text-dark));
+        --muted: light-dark(var(--muted-light), var(--muted-dark));
+        --border: light-dark(var(--border-light), var(--border-dark));
+        --accent: light-dark(var(--accent-light), var(--accent-dark));
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 24px 16px 56px;
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+      font-size: 16px;
+    }
+
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px 28px;
+    }
+
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 20px;
+      margin-bottom: 28px;
+    }
+
+    .app-badge {
+      display: inline-block;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--accent);
+      letter-spacing: 0.02em;
+      margin-bottom: 6px;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: 1.75rem;
+      line-height: 1.25;
+    }
+
+    .meta {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    .nav {
+      display: flex;
+      gap: 12px;
+      margin-top: 16px;
+      flex-wrap: wrap;
+    }
+
+    .nav a {
+      display: inline-block;
+      padding: 6px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      color: var(--accent);
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+
+    .nav a:hover,
+    .nav a:focus-visible {
+      border-color: var(--accent);
+      text-decoration: underline;
+    }
+
+    h2 {
+      margin: 28px 0 10px;
+      font-size: 1.25rem;
+      color: var(--accent);
+    }
+
+    h3 {
+      margin: 18px 0 8px;
+      font-size: 1.05rem;
+    }
+
+    p {
+      margin: 0 0 12px;
+    }
+
+    ul {
+      margin: 0 0 14px;
+      padding-left: 22px;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    a {
+      color: var(--accent);
+    }
+
+    hr {
+      border: 0;
+      border-top: 1px solid var(--border);
+      margin: 40px 0;
+    }
+
+    footer {
+      margin-top: 32px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 600px) {
+      main {
+        padding: 24px 18px;
+      }
+      h1 {
+        font-size: 1.45rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="app-badge">Usturlap - Namaz Vakti</div>
+      <h1>Destek / Support</h1>
+      <p class="meta">Uygulama desteği, geri bildirim ve sık sorulan sorular / App support, feedback &amp; FAQ</p>
+      <nav class="nav" aria-label="Sayfa bağlantıları / Page links">
+        <a href="#tr">Türkçe</a>
+        <a href="#en">English</a>
+        <a href="./privacy.html">Gizlilik Politikası / Privacy Policy</a>
+      </nav>
+    </header>
+
+    <article id="tr" lang="tr">
+      <h2>Yardım ve İletişim (Türkçe)</h2>
+      <p>
+        <strong>Usturlap - Namaz Vakti</strong> ile ilgili soru, öneri veya hata bildirimleriniz için bize
+        e-posta gönderebilirsiniz:
+      </p>
+      <p>
+        <strong>E-posta:</strong> <a href="mailto:fedaideveloper@gmail.com">fedaideveloper@gmail.com</a>
+      </p>
+
+      <h3>Sık Sorulan Sorular</h3>
+      <ul>
+        <li>
+          <strong>Kıble pusulası doğru yönü göstermiyor:</strong> Telefonunuzu metal yüzeylerden ve mıknatıslı
+          kılıflardan uzaklaştırıp havada 8 (sekiz) çizecek şekilde hareket ettirerek pusulayı kalibre edin.
+          Konum izninin açık olduğundan emin olun.
+        </li>
+        <li>
+          <strong>Vakit bildirimleri gelmiyor:</strong> Uygulama içi <em>Ayarlar → Vakit Hatırlatıcıları</em>
+          bölümünden istediğiniz vakitlerin açık olduğunu ve cihaz ayarlarında bildirim izninin verildiğini
+          kontrol edin.
+        </li>
+        <li>
+          <strong>Widget güncellenmiyor:</strong> Ana ekran widget’ını kaldırıp yeniden ekleyin ve uygulamayı
+          bir kez açarak güncel vakitlerin eşitlenmesini sağlayın.
+        </li>
+      </ul>
+    </article>
+
+    <hr>
+
+    <article id="en" lang="en">
+      <h2>Help &amp; Contact (English)</h2>
+      <p>
+        For questions, feedback, or bug reports regarding <strong>Usturlap - Namaz Vakti</strong>, please
+        contact us by email:
+      </p>
+      <p>
+        <strong>Email:</strong> <a href="mailto:fedaideveloper@gmail.com">fedaideveloper@gmail.com</a>
+      </p>
+
+      <h3>Frequently Asked Questions</h3>
+      <ul>
+        <li>
+          <strong>Qibla compass calibration:</strong> Keep your device away from magnetic cases or metal objects
+          and move it in a figure-8 motion to calibrate the compass sensor. Ensure Location Services are enabled
+          for the app.
+        </li>
+        <li>
+          <strong>Prayer reminders not appearing:</strong> Check <em>Settings → Prayer Reminders</em> inside the
+          app and make sure system notifications are enabled for Usturlap - Namaz Vakti.
+        </li>
+        <li>
+          <strong>Widget not refreshing:</strong> Remove and re-add the home-screen widget, then open the app
+          once to sync the latest prayer schedule.
+        </li>
+      </ul>
+    </article>
+
+    <footer>
+      &copy; 2026 Usturlap - Namaz Vakti &middot;
+      <a href="mailto:fedaideveloper@gmail.com">fedaideveloper@gmail.com</a> &middot;
+      <a href="./privacy.html">Gizlilik Politikası / Privacy Policy</a>
+    </footer>
+  </main>
+</body>
+</html>
